@@ -13,4 +13,7 @@ https://github.com/123456kajal/Training-Work/blob/main/Day%202%20Work.txt
 
 # Day 3
 Pandoc is the universal document management system that supports the multiple extensions of file. 
-Study about the pandoc system that how it works and the commands that are being used in it and how the conversion of files from one extension to other will take place using command line  
+Study about the pandoc system that how it works and the commands that are being used in it and how the conversion of files from one extension to other will take place using command line 
+
+# Day 4
+Changes  
